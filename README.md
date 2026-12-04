@@ -31,7 +31,7 @@ Five models were implemented and compared:
 * Reinforcement learning (RL)
 * Win-stay lose-shift (WSLS)
 * Choice kernel (CK)
-* Reinforcement learning with choice kernel (RL+CK)
+* Reinforcement learning with choice kernel (RLCK)
 
 Models were fitted using maximum likelihood estimation and compared using the Bayesian Information Criterion (BIC).
 
@@ -49,3 +49,31 @@ Analyses
 * Multistart optimization
 
 Main Findings
+Reinforcement learning was the most common best-fitting model, followed by win-stay lose-shift. Participants best fit by RL demonstrated the highest average accuracy, while participants best fit by WSLS were more likely to switch choices following unrewarded trials.
+
+Parameter and model recovery were generally stronger for simpler models. Overall model recovery accuracy was 59.33%, with the RLCK model demonstrating the greatest recovery difficulties.
+
+Reproducing the Analyses
+
+1. Open reinforcement_learning_final_project.ipynb in Google Colab.
+2. Obtain the original behavioral dataset from the study resources linked above.
+3. Upload the required dataset to the Colab environment and follow the data-loading instructions in the notebook.
+4. Run the notebook cells sequentially from top to bottom.
+5. The analyses, figures, and results tables will be generated within the notebook.
+
+The notebook uses fixed random seeds for the main stochastic analyses to improve reproducibility.
+
+Python Libraries
+
+* NumPy
+* pandas
+* SciPy
+* Matplotlib
+
+Limitations
+
+Some fitted parameters reached their allowed boundaries. More complex models demonstrated poor parameter and model recovery, limiting the interpretation of their fitted parameters. The simulations used a simplified representation of the original task, and the original study’s participant exclusion criteria were not fully replicated.
+
+Future Directions
+
+Future analyses could examine developmental differences in model preferences and parameter estimates, as well as models that distinguish learning from positive and negative outcomes.
